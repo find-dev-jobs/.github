@@ -3,11 +3,6 @@
 **Every engineering role at VC-backed companies, in one searchable list.**
 Live at **[find-dev-jobs.org](https://find-dev-jobs.org)**.
 
-Find Dev Jobs reads the job boards of top venture firms and the career pages of the
-companies they back, keeps only engineering roles, and refreshes the list twice a day.
-There are separate lists for the US and India. You can filter by role, location, experience and
-career stage, save jobs and filters, and check how well your résumé matches a role.
-
 It's free, and the code is open source under the MIT license.
 
 ## Help make it better
