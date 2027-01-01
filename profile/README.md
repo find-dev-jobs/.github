@@ -4,6 +4,7 @@
 Live at **[find-dev-jobs.org](https://find-dev-jobs.org)**.
 
 It's free, and the code is open source under the MIT license.
+Follow along on **[LinkedIn](https://www.linkedin.com/company/find-dev-jobs/)**.
 
 ## Help make it better
 
